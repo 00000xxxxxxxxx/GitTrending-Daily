@@ -1,4 +1,4 @@
-# 📊 GitHub Trending 日报 — 2026-12-13 (周日)
+# 📊 GitHub Trending 日报 — 2026-12-14 (周一)
 
 > 每日自动更新 · 数据来源: [GitHub](https://github.com/trending)
 
@@ -9,7 +9,7 @@
 > A collective list of free APIs
 
 
-🔤 **Python** · ⭐ **504,595** · 🍴 **57,255**
+🔤 **Python** · ⭐ **504,759** · 🍴 **57,299**
 
 🏷️ `api` `apis` `dataset` `development` `free` `list`
 
@@ -19,7 +19,7 @@
 > Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 
 
-🔤 **TypeScript** · ⭐ **497,881** · 🍴 **119,660**
+🔤 **TypeScript** · ⭐ **498,992** · 🍴 **119,839**
 
 🏷️ `agent-skills` `ai` `android` `claude-code` `cli` `cpp`
 
@@ -29,7 +29,7 @@
 > freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
 
 
-🔤 **TypeScript** · ⭐ **460,218** · 🍴 **47,287**
+🔤 **TypeScript** · ⭐ **460,243** · 🍴 **47,303**
 
 🏷️ `careers` `certification` `community` `curriculum` `d3` `education`
 
@@ -39,7 +39,7 @@
 > :books: Freely available programming books
 
 
-🔤 **Python** · ⭐ **403,719** · 🍴 **67,350**
+🔤 **Python** · ⭐ **403,766** · 🍴 **67,355**
 
 🏷️ `books` `education` `hacktoberfest` `list` `resource`
 
@@ -49,7 +49,7 @@
 > The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-🔤 **TypeScript** · ⭐ **396,092** · 🍴 **83,245**
+🔤 **TypeScript** · ⭐ **396,145** · 🍴 **84,040**
 
 🏷️ `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data`
 
@@ -59,7 +59,7 @@
 > Interactive roadmaps, guides and other educational content to help developers grow in their careers.
 
 
-🔤 **TypeScript** · ⭐ **373,767** · 🍴 **45,507**
+🔤 **TypeScript** · ⭐ **373,813** · 🍴 **45,507**
 
 🏷️ `angular-roadmap` `backend-roadmap` `blockchain-roadmap` `computer-science` `dba-roadmap` `developer-roadmap`
 
@@ -69,7 +69,7 @@
 > Skills for Real Engineers. Straight from my .agents directory.
 
 
-🔤 **Shell** · ⭐ **345,991** · 🍴 **29,390**
+🔤 **Shell** · ⭐ **346,787** · 🍴 **29,459**
 
 
 ### 8. [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
@@ -77,7 +77,7 @@
 > A list of Free Software network services and web applications which can be hosted on your own servers
 
 
-⭐ **345,777** · 🍴 **16,130**
+⭐ **346,113** · 🍴 **16,142**
 
 🏷️ `awesome` `awesome-list` `cloud` `free-software` `hosting` `privacy`
 
@@ -87,7 +87,7 @@
 > The definitive list that answers "I want to do X in Python, which tool should I use?"
 
 
-🔤 **Python** · ⭐ **339,811** · 🍴 **29,225**
+🔤 **Python** · ⭐ **340,029** · 🍴 **29,228**
 
 🏷️ `awesome` `awesome-list` `python` `python-frameworks` `python-libraries` `python-tools`
 
@@ -97,7 +97,7 @@
 > An agentic skills framework & software development methodology that works.
 
 
-🔤 **Shell** · ⭐ **337,049** · 🍴 **30,087**
+🔤 **Shell** · ⭐ **337,595** · 🍴 **30,145**
 
 🏷️ `ai` `brainstorming` `coding` `obra` `sdlc` `skills`
 
@@ -107,7 +107,7 @@
 > The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 
 
-🔤 **JavaScript** · ⭐ **322,105** · 🍴 **47,138**
+🔤 **JavaScript** · ⭐ **322,672** · 🍴 **47,216**
 
 🏷️ `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm`
 
@@ -117,7 +117,7 @@
 > DeepSeek Harness: Everything is a Plugin.
 
 
-🔤 **TypeScript** · ⭐ **294,263** · 🍴 **37,001**
+🔤 **TypeScript** · ⭐ **294,788** · 🍴 **37,075**
 
 🏷️ `ai-agents` `cordis` `dsh` `dsh-plugin`
 
@@ -127,7 +127,7 @@
 > Curated list of project-based tutorials
 
 
-🔤 **Python** · ⭐ **291,463** · 🍴 **36,909**
+🔤 **Python** · ⭐ **291,513** · 🍴 **36,909**
 
 🏷️ `beginner-project` `cpp` `golang` `javascript` `project` `python`
 
@@ -137,7 +137,7 @@
 > The agent that grows with you
 
 
-🔤 **Python** · ⭐ **271,355** · 🍴 **62,219**
+🔤 **Python** · ⭐ **271,999** · 🍴 **62,535**
 
 🏷️ `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt` `claude`
 
@@ -147,7 +147,7 @@
 > Linux kernel source tree
 
 
-🔤 **C** · ⭐ **257,821** · 🍴 **66,898**
+🔤 **C** · ⭐ **257,919** · 🍴 **66,928**
 
 
 ### 16. [react/react](https://github.com/react/react)
@@ -155,7 +155,7 @@
 > The library for web and native user interfaces.
 
 
-🔤 **JavaScript** · ⭐ **252,564** · 🍴 **51,947**
+🔤 **JavaScript** · ⭐ **252,580** · 🍴 **51,949**
 
 🏷️ `declarative` `frontend` `javascript` `library` `react` `ui`
 
@@ -165,7 +165,7 @@
 > The open source coding agent.
 
 
-🔤 **Rust** · ⭐ **232,732** · 🍴 **31,915**
+🔤 **Rust** · ⭐ **232,975** · 🍴 **31,967**
 
 
 ### 18. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)
@@ -173,7 +173,7 @@
 > All Algorithms implemented in Python
 
 
-🔤 **Python** · ⭐ **226,791** · 🍴 **51,378**
+🔤 **Python** · ⭐ **226,806** · 🍴 **51,379**
 
 🏷️ `algorithm` `algorithm-competitions` `algorithms-implemented` `algos` `community-driven` `education`
 
@@ -183,7 +183,7 @@
 > Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 
 
-🔤 **TypeScript** · ⭐ **219,899** · 🍴 **11,590**
+🔤 **TypeScript** · ⭐ **220,228** · 🍴 **11,612**
 
 🏷️ `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
 
@@ -193,7 +193,7 @@
 > A feature-rich command-line audio/video downloader
 
 
-🔤 **Python** · ⭐ **215,114** · 🍴 **19,132**
+🔤 **Python** · ⭐ **215,413** · 🍴 **19,156**
 
 🏷️ `cli` `downloader` `python` `sponsorblock` `youtube-dl` `youtube-downloader`
 
@@ -208,4 +208,4 @@
 ![支付宝赞赏码](assets/alipay_qr.jpg)
 
 
-*最后更新: 2026-12-13 19:22:07*
+*最后更新: 2026-12-14 20:06:04*
