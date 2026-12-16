@@ -6,10 +6,14 @@ GitTrending-Daily: 每日 GitHub Trending 中文日报
 
 import json
 import os
+import re
+import time
 import requests
 from datetime import datetime, timezone, timedelta
 
 BEIJING_TZ = timezone(timedelta(hours=8))
+
+_TRANSLATE_CACHE = {}
 
 def _headers():
     """构造请求头；若存在 GITHUB_TOKEN 则鉴权（额度 5000/h，避免限流）"""
@@ -20,6 +24,61 @@ def _headers():
     else:
         print('[WARN] 未检测到 GITHUB_TOKEN，使用匿名额度（60/h，易被限流）')
     return h
+
+
+def _has_chinese(text):
+    """判断文本里是否已经有中文"""
+    return bool(re.search(r'[\u4e00-\u9fff]', text))
+
+
+def _translate_google(text):
+    """用 Google 翻译的公开接口（不需要 key），失败返回 None"""
+    try:
+        resp = requests.get(
+            'https://translate.googleapis.com/translate_a/single',
+            params={'client': 'gtx', 'sl': 'auto', 'tl': 'zh-CN', 'dt': 't', 'q': text},
+            timeout=10,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        parts = [seg[0] for seg in data[0] if seg and seg[0]]
+        result = ''.join(parts).strip()
+        return result or None
+    except Exception as e:
+        print(f'[WARN] Google 翻译失败: {e}')
+        return None
+
+
+def _translate_mymemory(text):
+    """免费备用翻译（MyMemory），不需要 key；失败返回 None"""
+    try:
+        resp = requests.get(
+            'https://api.mymemory.translated.net/get',
+            params={'q': text, 'langpair': 'en|zh-CN'},
+            timeout=15,
+        )
+        resp.raise_for_status()
+        translated = (resp.json().get('responseData') or {}).get('translatedText')
+        if translated and 'MYMEMORY WARNING' not in translated.upper():
+            return translated.strip()
+    except Exception as e:
+        print(f'[WARN] MyMemory 翻译失败: {e}')
+    return None
+
+
+def translate_to_zh(text):
+    """把英文简介翻成中文；失败则原样返回，保证日报生成不中断"""
+    if not text or not text.strip() or _has_chinese(text):
+        return text
+    if text in _TRANSLATE_CACHE:
+        return _TRANSLATE_CACHE[text]
+    for fn in (_translate_google, _translate_mymemory):
+        result = fn(text)
+        if result:
+            _TRANSLATE_CACHE[text] = result
+            return result
+        time.sleep(0.3)
+    return text
 
 
 def fetch_hot_repos():
@@ -178,7 +237,7 @@ def generate_markdown(repos):
 
     for i, repo in enumerate(repos, 1):
         full_name = repo.get('full_name', '?')
-        desc = repo.get('description', '暂无描述')
+        desc = translate_to_zh(repo.get('description', '暂无描述'))
         lang = repo.get('lang', '')
         stars = repo.get('stars', 0)
         forks = repo.get('forks', 0)
@@ -263,7 +322,7 @@ def main():
             'repos': [{
                 'name': r.get('full_name', ''),
                 'url': r.get('html_url', ''),
-                'description': r.get('description', ''),
+                'description': translate_to_zh(r.get('description', '') or ''),
                 'language': r.get('lang', ''),
                 'stars': r.get('stars', 0),
             } for r in repos]
