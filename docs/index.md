@@ -1,4 +1,4 @@
-# 📊 GitHub Trending 日报 — 2026-12-16 (周三)
+# 📊 GitHub Trending 日报 — 2026-12-17 (周四)
 
 > 每日自动更新 · 数据来源: [GitHub](https://github.com/trending)
 
@@ -9,7 +9,7 @@
 > 免费 API 集合列表
 
 
-🔤 **Python** · ⭐ **505,112** · 🍴 **57,378**
+🔤 **Python** · ⭐ **505,195** · 🍴 **57,400**
 
 🏷️ `api` `apis` `dataset` `development` `free` `list`
 
@@ -19,7 +19,7 @@
 > 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools
 
 
-🔤 **TypeScript** · ⭐ **501,441** · 🍴 **120,197**
+🔤 **TypeScript** · ⭐ **501,981** · 🍴 **120,264**
 
 🏷️ `agent-skills` `ai` `android` `claude-code` `cli` `cpp`
 
@@ -29,7 +29,7 @@
 > freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。
 
 
-🔤 **TypeScript** · ⭐ **460,321** · 🍴 **47,272**
+🔤 **TypeScript** · ⭐ **460,316** · 🍴 **46,903**
 
 🏷️ `careers` `certification` `community` `curriculum` `d3` `education`
 
@@ -39,7 +39,7 @@
 > ：书籍：免费提供的编程书籍
 
 
-🔤 **Python** · ⭐ **403,865** · 🍴 **67,365**
+🔤 **Python** · ⭐ **403,904** · 🍴 **67,361**
 
 🏷️ `books` `education` `hacktoberfest` `list` `resource`
 
@@ -49,7 +49,7 @@
 > 真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞
 
 
-🔤 **TypeScript** · ⭐ **396,300** · 🍴 **83,222**
+🔤 **TypeScript** · ⭐ **396,329** · 🍴 **83,228**
 
 🏷️ `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data`
 
@@ -59,7 +59,7 @@
 > 交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。
 
 
-🔤 **TypeScript** · ⭐ **373,923** · 🍴 **45,500**
+🔤 **TypeScript** · ⭐ **373,959** · 🍴 **45,500**
 
 🏷️ `angular-roadmap` `backend-roadmap` `blockchain-roadmap` `computer-science` `dba-roadmap` `developer-roadmap`
 
@@ -69,7 +69,7 @@
 > 真正工程师的技能。直接来自我的 .agents 目录。
 
 
-🔤 **Shell** · ⭐ **349,199** · 🍴 **29,666**
+🔤 **Shell** · ⭐ **349,834** · 🍴 **29,670**
 
 
 ### 8. [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
@@ -77,125 +77,125 @@
 > 可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表
 
 
-⭐ **346,764** · 🍴 **16,168**
+⭐ **346,935** · 🍴 **16,178**
 
 🏷️ `awesome` `awesome-list` `cloud` `free-software` `hosting` `privacy`
 
 
-### 9. [vinta/awesome-python](https://github.com/vinta/awesome-python)
-
-> 回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。
-
-
-🔤 **Python** · ⭐ **340,453** · 🍴 **29,242**
-
-🏷️ `awesome` `awesome-list` `python` `python-frameworks` `python-libraries` `python-tools`
-
-
-### 10. [obra/superpowers](https://github.com/obra/superpowers)
+### 9. [obra/superpowers](https://github.com/obra/superpowers)
 
 > 有效的代理技能框架和软件开发方法。
 
 
-🔤 **Shell** · ⭐ **339,021** · 🍴 **30,242**
+🔤 **Shell** · ⭐ **339,268** · 🍴 **30,220**
 
 🏷️ `ai` `brainstorming` `coding` `obra` `sdlc` `skills`
 
 
-### 11. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+### 10. [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
 > 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。
 
 
-🔤 **JavaScript** · ⭐ **323,793** · 🍴 **47,364**
+🔤 **JavaScript** · ⭐ **324,004** · 🍴 **47,386**
 
 🏷️ `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm`
 
 
-### 12. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
+### 11. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)
 
 > DeepSeek Harness：一切都是插件。
 
 
-🔤 **TypeScript** · ⭐ **295,946** · 🍴 **37,248**
+🔤 **TypeScript** · ⭐ **296,225** · 🍴 **37,271**
 
 🏷️ `ai-agents` `cordis` `dsh` `dsh-plugin`
 
 
-### 13. [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)
+### 12. [practical-tutorials/project-based-learning](https://github.com/practical-tutorials/project-based-learning)
 
 > 基于项目的教程精选列表
 
 
-🔤 **Python** · ⭐ **291,653** · 🍴 **36,917**
+🔤 **Python** · ⭐ **291,725** · 🍴 **36,920**
 
 🏷️ `beginner-project` `cpp` `golang` `javascript` `project` `python`
 
 
-### 14. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
+### 13. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)
 
 > 与您共同成长的代理商
 
 
-🔤 **Python** · ⭐ **273,429** · 🍴 **62,663**
+🔤 **Python** · ⭐ **273,604** · 🍴 **62,445**
 
 🏷️ `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt` `claude`
 
 
-### 15. [torvalds/linux](https://github.com/torvalds/linux)
+### 14. [torvalds/linux](https://github.com/torvalds/linux)
 
 > Linux 内核源码树
 
 
-🔤 **C** · ⭐ **256,947** · 🍴 **66,976**
+🔤 **C** · ⭐ **257,006** · 🍴 **66,643**
 
 
-### 16. [react/react](https://github.com/react/react)
+### 15. [react/react](https://github.com/react/react)
 
 > Web 和本机用户界面的库。
 
 
-🔤 **JavaScript** · ⭐ **251,428** · 🍴 **51,916**
+🔤 **JavaScript** · ⭐ **251,441** · 🍴 **51,912**
 
 🏷️ `declarative` `frontend` `javascript` `library` `react` `ui`
 
 
-### 17. [anomalyco/opencode](https://github.com/anomalyco/opencode)
+### 16. [anomalyco/opencode](https://github.com/anomalyco/opencode)
 
 > 开源编码代理。
 
 
-🔤 **Rust** · ⭐ **233,510** · 🍴 **32,071**
+🔤 **Rust** · ⭐ **233,625** · 🍴 **32,090**
 
 
-### 18. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+### 17. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
 
 > Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。
 
 
-🔤 **TypeScript** · ⭐ **220,978** · 🍴 **11,640**
+🔤 **TypeScript** · ⭐ **221,148** · 🍴 **11,634**
 
 🏷️ `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
 
 
-### 19. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
+### 18. [yt-dlp/yt-dlp](https://github.com/yt-dlp/yt-dlp)
 
 > 功能丰富的命令行音频/视频下载器
 
 
-🔤 **Python** · ⭐ **215,985** · 🍴 **19,189**
+🔤 **Python** · ⭐ **216,094** · 🍴 **19,186**
 
 🏷️ `cli` `downloader` `python` `sponsorblock` `youtube-dl` `youtube-downloader`
 
 
-### 20. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
+### 19. [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)
 
 > 让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。
 
 
-🔤 **JavaScript** · ⭐ **214,441** · 🍴 **12,739**
+🔤 **JavaScript** · ⭐ **214,847** · 🍴 **12,581**
 
 🏷️ `agent-skills` `ai-agents` `claude` `claude-code` `claude-code-plugin` `cursor-rules`
+
+
+### 20. [n8n-io/n8n](https://github.com/n8n-io/n8n)
+
+> 具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。
+
+
+🔤 **TypeScript** · ⭐ **214,394** · 🍴 **61,879**
+
+🏷️ `ai` `apis` `automation` `cli` `data-flow` `development`
 
 
 ---
@@ -208,4 +208,4 @@
 ![支付宝赞赏码](assets/alipay_qr.jpg)
 
 
-*最后更新: 2026-12-16 23:10:17*
+*最后更新: 2026-12-17 12:19:05*
