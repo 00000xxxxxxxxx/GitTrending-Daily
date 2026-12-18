@@ -4,16 +4,23 @@ GitTrending-Daily: 每日 GitHub Trending 中文日报
 使用 GitHub Search API 获取热门仓库
 """
 
+import hashlib
 import json
 import os
 import re
 import time
 import requests
 from datetime import datetime, timezone, timedelta
+from pathlib import Path
 
 BEIJING_TZ = timezone(timedelta(hours=8))
 
-_TRANSLATE_CACHE = {}
+TRANSLATION_CACHE_PATH = Path('output/translation-cache.json')
+TRANSLATION_CACHE_LIMIT = 200
+
+
+class TranslationRateLimited(Exception):
+    """翻译服务限流，本次运行不再请求它。"""
 
 def _headers():
     """构造请求头；若存在 GITHUB_TOKEN 则鉴权（额度 5000/h，避免限流）"""
@@ -44,8 +51,13 @@ def _translate_google(text):
         parts = [seg[0] for seg in data[0] if seg and seg[0]]
         result = ''.join(parts).strip()
         return result or None
-    except Exception as e:
-        print(f'[WARN] Google 翻译失败: {e}')
+    except requests.HTTPError as exc:
+        if exc.response is not None and exc.response.status_code == 429:
+            raise TranslationRateLimited from exc
+        print('[WARN] Google 翻译 HTTP 请求失败')
+        return None
+    except (requests.RequestException, ValueError, TypeError, IndexError, KeyError) as exc:
+        print(f'[WARN] Google 翻译失败: {type(exc).__name__}')
         return None
 
 
@@ -58,27 +70,99 @@ def _translate_mymemory(text):
             timeout=15,
         )
         resp.raise_for_status()
-        translated = (resp.json().get('responseData') or {}).get('translatedText')
-        if translated and 'MYMEMORY WARNING' not in translated.upper():
+        data = resp.json()
+        if isinstance(data, dict) and str(data.get('responseStatus')) == '429':
+            raise TranslationRateLimited
+        payload = data.get('responseData') if isinstance(data, dict) else None
+        translated = payload.get('translatedText') if isinstance(payload, dict) else None
+        if isinstance(translated, str) and 'MYMEMORY WARNING' not in translated.upper():
             return translated.strip()
-    except Exception as e:
-        print(f'[WARN] MyMemory 翻译失败: {e}')
+    except requests.HTTPError as exc:
+        if exc.response is not None and exc.response.status_code == 429:
+            raise TranslationRateLimited from exc
+        print('[WARN] MyMemory 翻译 HTTP 请求失败')
+    except (requests.RequestException, ValueError) as exc:
+        print(f'[WARN] MyMemory 翻译失败: {type(exc).__name__}')
     return None
 
 
-def translate_to_zh(text):
-    """把英文简介翻成中文；失败则原样返回，保证日报生成不中断"""
-    if not text or not text.strip() or _has_chinese(text):
-        return text
-    if text in _TRANSLATE_CACHE:
-        return _TRANSLATE_CACHE[text]
-    for fn in (_translate_google, _translate_mymemory):
-        result = fn(text)
-        if result:
-            _TRANSLATE_CACHE[text] = result
-            return result
-        time.sleep(0.3)
-    return text
+def load_translation_cache(path):
+    try:
+        data = json.loads(path.read_text(encoding='utf-8'))
+    except FileNotFoundError:
+        return {}
+    except (OSError, ValueError):
+        print('[WARN] 无法读取翻译缓存，本次从空缓存开始')
+        return {}
+    if not isinstance(data, dict):
+        return {}
+    valid = {
+        name: item for name, item in data.items()
+        if isinstance(item, dict)
+        and isinstance(item.get('source_sha256'), str)
+        and isinstance(item.get('translation'), str)
+        and item['translation'].strip()
+    }
+    return dict(list(valid.items())[-TRANSLATION_CACHE_LIMIT:])
+
+
+def save_translation_cache(path, cache):
+    bounded = dict(list(cache.items())[-TRANSLATION_CACHE_LIMIT:])
+    tmp = path.with_suffix('.tmp')
+    tmp.write_text(json.dumps(bounded, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    tmp.replace(path)
+
+
+def prepare_descriptions(repos, cache):
+    """每个项目只生成一次展示描述，让 Markdown 和 JSON 使用同一结果。"""
+    providers = [('Google', _translate_google), ('MyMemory', _translate_mymemory)]
+    limited = set()
+    counts = {'原文已是中文或为空': 0, '复用缓存': 0, '本次翻译': 0, '回退到原文': 0}
+
+    for repo in repos:
+        original = repo.get('description') or ''
+        display = original
+        if not original.strip() or _has_chinese(original):
+            counts['原文已是中文或为空'] += 1
+        else:
+            name = repo['full_name']
+            fingerprint = hashlib.sha256(original.encode('utf-8')).hexdigest()
+            entry = cache.get(name)
+            if entry and entry['source_sha256'] == fingerprint:
+                display = entry['translation']
+                cache[name] = cache.pop(name)  # 保留最近使用的译文
+                counts['复用缓存'] += 1
+            else:
+                for provider, translate in providers:
+                    if provider in limited:
+                        continue
+                    try:
+                        translation = translate(original)
+                    except TranslationRateLimited:
+                        limited.add(provider)
+                        print(f'[WARN] {provider} 返回 429，本次运行不再请求该服务')
+                        continue
+                    time.sleep(0.3)
+                    if translation and translation.strip() != original.strip():
+                        display = translation
+                        cache.pop(name, None)
+                        cache[name] = {'source_sha256': fingerprint, 'translation': display}
+                        counts['本次翻译'] += 1
+                        break
+                else:
+                    counts['回退到原文'] += 1
+
+        repo['display_description'] = display
+    return counts
+
+
+def report_translation_counts(counts):
+    summary = ' · '.join(f'{label}：{count}' for label, count in counts.items())
+    print(f'[INFO] 翻译统计：{summary}')
+    summary_path = os.environ.get('GITHUB_STEP_SUMMARY')
+    if summary_path:
+        with open(summary_path, 'a', encoding='utf-8') as file:
+            file.write(f'### 日报翻译\n\n{summary}\n\n')
 
 
 def fetch_hot_repos():
@@ -237,7 +321,7 @@ def generate_markdown(repos):
 
     for i, repo in enumerate(repos, 1):
         full_name = repo.get('full_name', '?')
-        desc = translate_to_zh(repo.get('description', '暂无描述'))
+        desc = repo['display_description']
         lang = repo.get('lang', '')
         stars = repo.get('stars', 0)
         forks = repo.get('forks', 0)
@@ -299,6 +383,9 @@ def main():
         print('[ERROR] 未获取到任何数据，且撤回本次提交：不覆盖 output/latest.json 与 docs/index.md')
         raise SystemExit(1)
 
+    cache = load_translation_cache(TRANSLATION_CACHE_PATH)
+    translation_counts = prepare_descriptions(repos, cache)
+
     # 生成日报
     markdown = generate_markdown(repos)
 
@@ -322,12 +409,15 @@ def main():
             'repos': [{
                 'name': r.get('full_name', ''),
                 'url': r.get('html_url', ''),
-                'description': translate_to_zh(r.get('description', '') or ''),
+                'description': r['display_description'],
                 'language': r.get('lang', ''),
                 'stars': r.get('stars', 0),
             } for r in repos]
         }, f, ensure_ascii=False, indent=2)
     print('[OK] JSON: output/latest.json')
+
+    save_translation_cache(TRANSLATION_CACHE_PATH, cache)
+    report_translation_counts(translation_counts)
 
     print('\n=== ✅ 完成 ===')
 
