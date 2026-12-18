@@ -1,146 +1,146 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "count": 20,
   "repos": [
     {
       "name": "public-apis/public-apis",
       "url": "https://github.com/public-apis/public-apis",
-      "description": "免费 API 集合列表",
+      "description": "A collective list of free APIs",
       "language": "Python",
-      "stars": 505195
+      "stars": 505323
     },
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
-      "description": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 501981
+      "stars": 503063
     },
     {
       "name": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
-      "description": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
+      "description": "freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.",
       "language": "TypeScript",
-      "stars": 460316
+      "stars": 460348
     },
     {
       "name": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
-      "description": "：书籍：免费提供的编程书籍",
+      "description": ":books: Freely available programming books",
       "language": "Python",
-      "stars": 403904
+      "stars": 403951
     },
     {
       "name": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
-      "description": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
+      "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
       "language": "TypeScript",
-      "stars": 396329
+      "stars": 396374
     },
     {
       "name": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
-      "description": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
+      "description": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
       "language": "TypeScript",
-      "stars": 373959
+      "stars": 374030
     },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
-      "description": "真正工程师的技能。直接来自我的 .agents 目录。",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 349834
+      "stars": 351030
     },
     {
       "name": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
-      "description": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表",
+      "description": "A list of Free Software network services and web applications which can be hosted on your own servers",
       "language": "",
-      "stars": 346935
+      "stars": 347232
     },
     {
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
-      "description": "有效的代理技能框架和软件开发方法。",
+      "description": "An agentic skills framework & software development methodology that works.",
       "language": "Shell",
-      "stars": 339268
+      "stars": 339879
     },
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
-      "description": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 324004
+      "stars": 324415
     },
     {
       "name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
-      "description": "DeepSeek Harness：一切都是插件。",
+      "description": "DeepSeek Harness: Everything is a Plugin.",
       "language": "TypeScript",
-      "stars": 296225
+      "stars": 296817
     },
     {
       "name": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
-      "description": "基于项目的教程精选列表",
+      "description": "Curated list of project-based tutorials",
       "language": "Python",
-      "stars": 291725
+      "stars": 291786
     },
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
-      "description": "与您共同成长的代理商",
+      "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 273604
+      "stars": 273976
     },
     {
       "name": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
-      "description": "Linux 内核源码树",
+      "description": "Linux kernel source tree",
       "language": "C",
-      "stars": 257006
+      "stars": 257129
     },
     {
       "name": "react/react",
       "url": "https://github.com/react/react",
-      "description": "Web 和本机用户界面的库。",
+      "description": "The library for web and native user interfaces.",
       "language": "JavaScript",
-      "stars": 251441
+      "stars": 251488
     },
     {
       "name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
-      "description": "开源编码代理。",
+      "description": "The open source coding agent.",
       "language": "Rust",
-      "stars": 233625
+      "stars": 233955
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
-      "description": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars": 221148
+      "stars": 221457
     },
     {
       "name": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
-      "description": "功能丰富的命令行音频/视频下载器",
+      "description": "A feature-rich command-line audio/video downloader",
       "language": "Python",
-      "stars": 216094
+      "stars": 216330
     },
     {
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
-      "description": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
       "language": "JavaScript",
-      "stars": 214847
+      "stars": 215511
     },
     {
       "name": "n8n-io/n8n",
       "url": "https://github.com/n8n-io/n8n",
-      "description": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
       "language": "TypeScript",
-      "stars": 214394
+      "stars": 214494
     }
   ]
 }
