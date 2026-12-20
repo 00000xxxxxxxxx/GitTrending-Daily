@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "count": 20,
   "repos": [
     {
@@ -7,140 +7,140 @@
       "url": "https://github.com/public-apis/public-apis",
       "description": "免费 API 集合列表",
       "language": "Python",
-      "stars": 505415
+      "stars": 505539
     },
     {
       "name": "morluto/rea",
       "url": "https://github.com/morluto/rea",
       "description": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools",
       "language": "TypeScript",
-      "stars": 504058
+      "stars": 504885
     },
     {
       "name": "freeCodeCamp/freeCodeCamp",
       "url": "https://github.com/freeCodeCamp/freeCodeCamp",
       "description": "freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。",
       "language": "TypeScript",
-      "stars": 460350
+      "stars": 460399
     },
     {
       "name": "EbookFoundation/free-programming-books",
       "url": "https://github.com/EbookFoundation/free-programming-books",
       "description": "：书籍：免费提供的编程书籍",
       "language": "Python",
-      "stars": 403961
+      "stars": 404004
     },
     {
       "name": "openclaw/openclaw",
       "url": "https://github.com/openclaw/openclaw",
       "description": "真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞",
       "language": "TypeScript",
-      "stars": 396418
+      "stars": 396473
     },
     {
       "name": "nilbuild/developer-roadmap",
       "url": "https://github.com/nilbuild/developer-roadmap",
       "description": "交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。",
       "language": "TypeScript",
-      "stars": 374084
+      "stars": 374150
     },
     {
       "name": "mattpocock/skills",
       "url": "https://github.com/mattpocock/skills",
       "description": "真正工程师的技能。直接来自我的 .agents 目录。",
       "language": "Shell",
-      "stars": 352151
+      "stars": 353137
     },
     {
       "name": "awesome-selfhosted/awesome-selfhosted",
       "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
       "description": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表",
       "language": "",
-      "stars": 347541
+      "stars": 347855
+    },
+    {
+      "name": "vinta/awesome-python",
+      "url": "https://github.com/vinta/awesome-python",
+      "description": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。",
+      "language": "Python",
+      "stars": 341123
     },
     {
       "name": "obra/superpowers",
       "url": "https://github.com/obra/superpowers",
       "description": "有效的代理技能框架和软件开发方法。",
       "language": "Shell",
-      "stars": 340497
+      "stars": 340939
     },
     {
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "description": "代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。",
       "language": "JavaScript",
-      "stars": 324747
+      "stars": 325194
     },
     {
       "name": "deepseek-ai/deepseek-harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "description": "DeepSeek Harness：一切都是插件。",
       "language": "TypeScript",
-      "stars": 297282
+      "stars": 297642
     },
     {
       "name": "practical-tutorials/project-based-learning",
       "url": "https://github.com/practical-tutorials/project-based-learning",
       "description": "基于项目的教程精选列表",
       "language": "Python",
-      "stars": 291817
+      "stars": 291885
     },
     {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "description": "与您共同成长的代理商",
       "language": "Python",
-      "stars": 274312
+      "stars": 274622
     },
     {
       "name": "torvalds/linux",
       "url": "https://github.com/torvalds/linux",
       "description": "Linux 内核源码树",
       "language": "C",
-      "stars": 257212
+      "stars": 257329
     },
     {
       "name": "react/react",
       "url": "https://github.com/react/react",
       "description": "Web 和本机用户界面的库。",
       "language": "JavaScript",
-      "stars": 251499
+      "stars": 251539
     },
     {
       "name": "anomalyco/opencode",
       "url": "https://github.com/anomalyco/opencode",
       "description": "开源编码代理。",
       "language": "Rust",
-      "stars": 234278
+      "stars": 234564
     },
     {
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "description": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。",
       "language": "TypeScript",
-      "stars": 221750
+      "stars": 222031
     },
     {
       "name": "yt-dlp/yt-dlp",
       "url": "https://github.com/yt-dlp/yt-dlp",
       "description": "功能丰富的命令行音频/视频下载器",
       "language": "Python",
-      "stars": 216561
+      "stars": 216839
     },
     {
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "description": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。",
       "language": "JavaScript",
-      "stars": 216088
-    },
-    {
-      "name": "n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "description": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。",
-      "language": "TypeScript",
-      "stars": 214611
+      "stars": 216704
     }
   ]
 }
