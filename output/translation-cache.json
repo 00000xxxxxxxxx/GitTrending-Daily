@@ -1,15 +1,19 @@
 {
-  "n8n-io/n8n": {
-    "source_sha256": "8631094c2598ff171e604c53ae2ed90d350972a23136eba0f50c6f6e7dcab202",
-    "translation": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。"
+  "practical-tutorials/project-based-learning": {
+    "source_sha256": "e21734a97e0d3d8137df2b63ef6551f5850e11d821c159dfd3eb77df535ee9e4",
+    "translation": "基于项目的教程精选列表"
   },
-  "public-apis/public-apis": {
-    "source_sha256": "d8afe2183f716e3c17f4f1c5500ca8da126b3df7f9eb57e8daa2fa9effe96289",
-    "translation": "免费 API 集合列表"
+  "DietrichGebert/ponytail": {
+    "source_sha256": "b4c66a09f2c118ca2fed4364f32b6ddb2e2328fc047dd08686cff77d62d9e1ef",
+    "translation": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。"
   },
   "morluto/rea": {
     "source_sha256": "b09c5c1d5be38e98eb053b34b4210758080bfdc21b262a29447b6f5cbd0d0f6b",
     "translation": "对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools"
+  },
+  "public-apis/public-apis": {
+    "source_sha256": "d8afe2183f716e3c17f4f1c5500ca8da126b3df7f9eb57e8daa2fa9effe96289",
+    "translation": "免费 API 集合列表"
   },
   "freeCodeCamp/freeCodeCamp": {
     "source_sha256": "f76edb48481384ad6b6b870280b2881f9228f3e7e19a99e6fb1402f3366c147f",
@@ -35,13 +39,13 @@
     "source_sha256": "9b8ed28423f60ae55c98478f18c0a8d96d603458c6fa1d074a8ea77e2fe5f1b3",
     "translation": "可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表"
   },
-  "vinta/awesome-python": {
-    "source_sha256": "2c2478dca89c29a82ab6f70f9eb926f7479a97bc2b37dc4ecf3cbba3a139f2de",
-    "translation": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。"
-  },
   "obra/superpowers": {
     "source_sha256": "92f209e7344165c360d1025c9525accffea5726558abcc94d051ad7e8e55ac49",
     "translation": "有效的代理技能框架和软件开发方法。"
+  },
+  "vinta/awesome-python": {
+    "source_sha256": "2c2478dca89c29a82ab6f70f9eb926f7479a97bc2b37dc4ecf3cbba3a139f2de",
+    "translation": "回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。"
   },
   "affaan-m/ECC": {
     "source_sha256": "e4eb8aaa1f3709dfbddd66df722d80fd434b7b9b9867fddd8330683c2965308f",
@@ -50,10 +54,6 @@
   "deepseek-ai/deepseek-harness": {
     "source_sha256": "d3da329e87511b2cec0669e33aa43e0aeeb13d544bbb744523d4c72e521308b2",
     "translation": "DeepSeek Harness：一切都是插件。"
-  },
-  "practical-tutorials/project-based-learning": {
-    "source_sha256": "e21734a97e0d3d8137df2b63ef6551f5850e11d821c159dfd3eb77df535ee9e4",
-    "translation": "基于项目的教程精选列表"
   },
   "NousResearch/hermes-agent": {
     "source_sha256": "ad2e9ffbd873d0bec5a9d7ca5911a8c3620ec346c9d0a51a483e3ab23eb81f45",
@@ -79,8 +79,8 @@
     "source_sha256": "335d328579f770b59d5e66c024a953a2f1a7ae9219a4e5343d8e0d9bd649dfe7",
     "translation": "功能丰富的命令行音频/视频下载器"
   },
-  "DietrichGebert/ponytail": {
-    "source_sha256": "b4c66a09f2c118ca2fed4364f32b6ddb2e2328fc047dd08686cff77d62d9e1ef",
-    "translation": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。"
+  "n8n-io/n8n": {
+    "source_sha256": "8631094c2598ff171e604c53ae2ed90d350972a23136eba0f50c6f6e7dcab202",
+    "translation": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。"
   }
 }
