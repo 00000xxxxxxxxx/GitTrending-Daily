@@ -1,11 +1,19 @@
 {
-  "practical-tutorials/project-based-learning": {
-    "source_sha256": "e21734a97e0d3d8137df2b63ef6551f5850e11d821c159dfd3eb77df535ee9e4",
-    "translation": "基于项目的教程精选列表"
-  },
   "DietrichGebert/ponytail": {
     "source_sha256": "b4c66a09f2c118ca2fed4364f32b6ddb2e2328fc047dd08686cff77d62d9e1ef",
     "translation": "让你的人工智能代理像房间里最懒的高级开发人员一样思考。最好的代码是你从未编写过的代码。"
+  },
+  "yt-dlp/yt-dlp": {
+    "source_sha256": "335d328579f770b59d5e66c024a953a2f1a7ae9219a4e5343d8e0d9bd649dfe7",
+    "translation": "功能丰富的命令行音频/视频下载器"
+  },
+  "n8n-io/n8n": {
+    "source_sha256": "8631094c2598ff171e604c53ae2ed90d350972a23136eba0f50c6f6e7dcab202",
+    "translation": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "source_sha256": "12053b22a61482810e6087e5fa03595394dfb4d392e0967447739d30639cad0e",
+    "translation": "通过从头开始重新创建您最喜欢的技术来掌握编程。"
   },
   "morluto/rea": {
     "source_sha256": "b09c5c1d5be38e98eb053b34b4210758080bfdc21b262a29447b6f5cbd0d0f6b",
@@ -55,6 +63,10 @@
     "source_sha256": "d3da329e87511b2cec0669e33aa43e0aeeb13d544bbb744523d4c72e521308b2",
     "translation": "DeepSeek Harness：一切都是插件。"
   },
+  "practical-tutorials/project-based-learning": {
+    "source_sha256": "e21734a97e0d3d8137df2b63ef6551f5850e11d821c159dfd3eb77df535ee9e4",
+    "translation": "基于项目的教程精选列表"
+  },
   "NousResearch/hermes-agent": {
     "source_sha256": "ad2e9ffbd873d0bec5a9d7ca5911a8c3620ec346c9d0a51a483e3ab23eb81f45",
     "translation": "与您共同成长的代理商"
@@ -71,16 +83,12 @@
     "source_sha256": "99ed60689127fa648ce7ee509ab29ef4e4333c30f28151799868d3b8d998b048",
     "translation": "开源编码代理。"
   },
+  "TheAlgorithms/Python": {
+    "source_sha256": "473196f03e4b9e62e3360384cd92928869d25856f35aeded9de7e4ca322f25ef",
+    "translation": "所有算法均用Python实现"
+  },
   "firecrawl/firecrawl": {
     "source_sha256": "405fff48397a7abb10f4fc1e1558d2e01131722a8487eab3632ca5e9f8de8ed9",
     "translation": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
-  },
-  "yt-dlp/yt-dlp": {
-    "source_sha256": "335d328579f770b59d5e66c024a953a2f1a7ae9219a4e5343d8e0d9bd649dfe7",
-    "translation": "功能丰富的命令行音频/视频下载器"
-  },
-  "n8n-io/n8n": {
-    "source_sha256": "8631094c2598ff171e604c53ae2ed90d350972a23136eba0f50c6f6e7dcab202",
-    "translation": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。"
   }
 }
