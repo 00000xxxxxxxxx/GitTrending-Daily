@@ -1,4 +1,4 @@
-# 📊 GitHub Trending 日报 — 2026-12-22 (周二)
+# 📊 GitHub Trending 日报 — 2026-12-23 (周三)
 
 > 每日自动更新 · 数据来源: [GitHub](https://github.com/trending)
 
@@ -9,7 +9,7 @@
 > 通过从头开始重新创建您最喜欢的技术来掌握编程。
 
 
-🔤 **Markdown** · ⭐ **570,422** · 🍴 **53,189**
+🔤 **Markdown** · ⭐ **570,610** · 🍴 **53,195**
 
 🏷️ `awesome-list` `free` `programming` `tutorial-code` `tutorial-exercises` `tutorials`
 
@@ -19,7 +19,7 @@
 > 对任何事物进行逆向工程，重新构想一切。 RE 从应用程序行为到本机二进制文件的任何内容。   不和谐：https://discord.gg/reatools
 
 
-🔤 **TypeScript** · ⭐ **506,981** · 🍴 **120,938**
+🔤 **TypeScript** · ⭐ **508,074** · 🍴 **121,090**
 
 🏷️ `agent-skills` `ai` `android` `claude-code` `cli` `cpp`
 
@@ -29,7 +29,7 @@
 > 免费 API 集合列表
 
 
-🔤 **Python** · ⭐ **505,857** · 🍴 **57,606**
+🔤 **Python** · ⭐ **505,980** · 🍴 **57,641**
 
 🏷️ `api` `apis` `dataset` `development` `free` `list`
 
@@ -39,7 +39,7 @@
 > freeCodeCamp.org 的开源代码库和课程。免费学习数学、编程和计算机科学。
 
 
-🔤 **TypeScript** · ⭐ **460,464** · 🍴 **46,911**
+🔤 **TypeScript** · ⭐ **460,507** · 🍴 **46,920**
 
 🏷️ `careers` `certification` `community` `curriculum` `d3` `education`
 
@@ -49,7 +49,7 @@
 > ：书籍：免费提供的编程书籍
 
 
-🔤 **Python** · ⭐ **404,131** · 🍴 **67,428**
+🔤 **Python** · ⭐ **404,208** · 🍴 **67,392**
 
 🏷️ `books` `education` `hacktoberfest` `list` `resource`
 
@@ -59,7 +59,7 @@
 > 真正做事的人工智能。任何操作系统。任何平台。龙虾方式。 🦞
 
 
-🔤 **TypeScript** · ⭐ **396,586** · 🍴 **83,254**
+🔤 **TypeScript** · ⭐ **396,640** · 🍴 **83,257**
 
 🏷️ `ai` `assistant` `crustacean` `molty` `openclaw` `own-your-data`
 
@@ -69,7 +69,7 @@
 > 交互式路线图、指南和其他教育内容可帮助开发人员在职业生涯中成长。
 
 
-🔤 **TypeScript** · ⭐ **374,275** · 🍴 **45,657**
+🔤 **TypeScript** · ⭐ **374,401** · 🍴 **45,535**
 
 🏷️ `angular-roadmap` `backend-roadmap` `blockchain-roadmap` `computer-science` `dba-roadmap` `developer-roadmap`
 
@@ -79,7 +79,7 @@
 > 真正工程师的技能。直接来自我的 .agents 目录。
 
 
-🔤 **Shell** · ⭐ **354,816** · 🍴 **30,040**
+🔤 **Shell** · ⭐ **355,578** · 🍴 **30,115**
 
 
 ### 9. [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
@@ -87,7 +87,7 @@
 > 可以在您自己的服务器上托管的自由软件网络服务和 Web 应用程序的列表
 
 
-⭐ **348,610** · 🍴 **16,239**
+⭐ **348,906** · 🍴 **16,245**
 
 🏷️ `awesome` `awesome-list` `cloud` `free-software` `hosting` `privacy`
 
@@ -97,7 +97,7 @@
 > 有效的代理技能框架和软件开发方法。
 
 
-🔤 **Shell** · ⭐ **341,952** · 🍴 **30,304**
+🔤 **Shell** · ⭐ **342,460** · 🍴 **30,334**
 
 🏷️ `ai` `brainstorming` `coding` `obra` `sdlc` `skills`
 
@@ -107,7 +107,7 @@
 > 回答“我想用 Python 做 X，我应该使用哪个工具？”的最终列表。
 
 
-🔤 **Python** · ⭐ **341,628** · 🍴 **29,275**
+🔤 **Python** · ⭐ **341,858** · 🍴 **29,288**
 
 🏷️ `awesome` `awesome-list` `python` `python-frameworks` `python-libraries` `python-tools`
 
@@ -117,7 +117,7 @@
 > 代理利用性能优化系统。 Claude Code、Codex、Opencode、Cursor 等的技能、直觉、记忆、安全性和研究优先的开发。
 
 
-🔤 **JavaScript** · ⭐ **326,407** · 🍴 **47,663**
+🔤 **JavaScript** · ⭐ **326,988** · 🍴 **47,714**
 
 🏷️ `ai-agents` `anthropic` `claude` `claude-code` `developer-tools` `llm`
 
@@ -127,7 +127,7 @@
 > DeepSeek Harness：一切都是插件。
 
 
-🔤 **TypeScript** · ⭐ **298,462** · 🍴 **37,617**
+🔤 **TypeScript** · ⭐ **298,919** · 🍴 **37,686**
 
 🏷️ `ai-agents` `cordis` `dsh` `dsh-plugin`
 
@@ -137,7 +137,7 @@
 > 基于项目的教程精选列表
 
 
-🔤 **Python** · ⭐ **291,982** · 🍴 **36,951**
+🔤 **Python** · ⭐ **292,100** · 🍴 **36,965**
 
 🏷️ `beginner-project` `cpp` `golang` `javascript` `project` `python`
 
@@ -147,7 +147,7 @@
 > 与您共同成长的代理商
 
 
-🔤 **Python** · ⭐ **275,270** · 🍴 **62,970**
+🔤 **Python** · ⭐ **275,550** · 🍴 **63,054**
 
 🏷️ `ai` `ai-agent` `ai-agents` `anthropic` `chatgpt` `claude`
 
@@ -157,7 +157,7 @@
 > Linux 内核源码树
 
 
-🔤 **C** · ⭐ **257,534** · 🍴 **66,913**
+🔤 **C** · ⭐ **257,686** · 🍴 **66,820**
 
 
 ### 17. [react/react](https://github.com/react/react)
@@ -165,7 +165,7 @@
 > Web 和本机用户界面的库。
 
 
-🔤 **JavaScript** · ⭐ **251,547** · 🍴 **52,036**
+🔤 **JavaScript** · ⭐ **251,599** · 🍴 **51,944**
 
 🏷️ `declarative` `frontend` `javascript` `library` `react` `ui`
 
@@ -175,7 +175,7 @@
 > 开源编码代理。
 
 
-🔤 **Rust** · ⭐ **235,137** · 🍴 **32,383**
+🔤 **Rust** · ⭐ **235,408** · 🍴 **32,446**
 
 
 ### 19. [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python)
@@ -183,7 +183,7 @@
 > 所有算法均用Python实现
 
 
-🔤 **Python** · ⭐ **226,913** · 🍴 **51,402**
+🔤 **Python** · ⭐ **226,939** · 🍴 **51,403**
 
 🏷️ `algorithm` `algorithm-competitions` `algorithms-implemented` `algos` `community-driven` `education`
 
@@ -193,7 +193,7 @@
 > Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。
 
 
-🔤 **TypeScript** · ⭐ **222,811** · 🍴 **11,618**
+🔤 **TypeScript** · ⭐ **223,180** · 🍴 **11,636**
 
 🏷️ `ai` `ai-agents` `ai-crawler` `ai-scraping` `ai-search` `crawler`
 
@@ -208,4 +208,4 @@
 ![支付宝赞赏码](assets/alipay_qr.jpg)
 
 
-*最后更新: 2026-12-22 13:11:34*
+*最后更新: 2026-12-23 12:28:46*
