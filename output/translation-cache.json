@@ -7,13 +7,17 @@
     "source_sha256": "8631094c2598ff171e604c53ae2ed90d350972a23136eba0f50c6f6e7dcab202",
     "translation": "具有原生 AI 功能的公平代码工作流程自动化平台。将可视化构建与自定义代码、自托管或云、400 多个集成相结合。"
   },
-  "codecrafters-io/build-your-own-x": {
-    "source_sha256": "12053b22a61482810e6087e5fa03595394dfb4d392e0967447739d30639cad0e",
-    "translation": "通过从头开始重新创建您最喜欢的技术来掌握编程。"
-  },
   "TheAlgorithms/Python": {
     "source_sha256": "473196f03e4b9e62e3360384cd92928869d25856f35aeded9de7e4ca322f25ef",
     "translation": "所有算法均用Python实现"
+  },
+  "yt-dlp/yt-dlp": {
+    "source_sha256": "335d328579f770b59d5e66c024a953a2f1a7ae9219a4e5343d8e0d9bd649dfe7",
+    "translation": "功能丰富的命令行音频/视频下载器"
+  },
+  "codecrafters-io/build-your-own-x": {
+    "source_sha256": "12053b22a61482810e6087e5fa03595394dfb4d392e0967447739d30639cad0e",
+    "translation": "通过从头开始重新创建您最喜欢的技术来掌握编程。"
   },
   "morluto/rea": {
     "source_sha256": "b09c5c1d5be38e98eb053b34b4210758080bfdc21b262a29447b6f5cbd0d0f6b",
@@ -90,9 +94,5 @@
   "stablyai/orca": {
     "source_sha256": "ccd9622403c8c2c731a672f44954bede991f6846ba5487c978ce82fed749482a",
     "translation": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
-  },
-  "yt-dlp/yt-dlp": {
-    "source_sha256": "335d328579f770b59d5e66c024a953a2f1a7ae9219a4e5343d8e0d9bd649dfe7",
-    "translation": "功能丰富的命令行音频/视频下载器"
   }
 }
