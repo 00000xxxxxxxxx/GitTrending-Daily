@@ -87,12 +87,12 @@
     "source_sha256": "99ed60689127fa648ce7ee509ab29ef4e4333c30f28151799868d3b8d998b048",
     "translation": "开源编码代理。"
   },
-  "firecrawl/firecrawl": {
-    "source_sha256": "405fff48397a7abb10f4fc1e1558d2e01131722a8487eab3632ca5e9f8de8ed9",
-    "translation": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
-  },
   "stablyai/orca": {
     "source_sha256": "ccd9622403c8c2c731a672f44954bede991f6846ba5487c978ce82fed749482a",
     "translation": "Orca 允许您使用自己的订阅运行一组机器人（例如 Claude Code、Grok、Agy、Codex）。可在桌面、移动和远程运行时使用。"
+  },
+  "firecrawl/firecrawl": {
+    "source_sha256": "405fff48397a7abb10f4fc1e1558d2e01131722a8487eab3632ca5e9f8de8ed9",
+    "translation": "Firecrawl 是让您的座席变得更聪明的知识基础设施。它将您的代理连接到网络以及我们的图书馆 Alexandria。"
   }
 }
